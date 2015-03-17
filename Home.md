@@ -6,7 +6,7 @@ To begin exploring Kindling, choose from one of the following sections:
   * [Setup Kindling](/awayken/kindling/wiki/Setup-Kindling)
   * [Creating Pages in Kindling](/awayken/kindling/wiki/Creating-Pages-in-Kindling)
   * [Creating Templates in Kindling](/awayken/kindling/wiki/Creating-Templates-in-Kindling)
-  * Creating Plugins in Kindling
+  * [Creating Plugins in Kindling](/awayken/kindling/wiki/Creating-Plugins-in-Kindling)
 
 Submit questions or issues on the Issues tab.
 
