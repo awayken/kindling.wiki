@@ -3,7 +3,7 @@
 To begin exploring Kindling, choose from one of the following sections:
 
   * [Installing Kindling](/awayken/kindling/wiki/Install-Kindling)
-  * Setup Kindling
+  * [Setup Kindling](/awayken/kindling/wiki/Setup-Kindling)
   * Creating Pages in Kindling
   * Creating Templates in Kindling
   * Creating Plugins in Kindling
